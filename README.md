@@ -9,7 +9,6 @@ This repository is the evidence for the entry: fine-tuning details, the before/a
 | Quantization | GGUF Q8_0 (1.6 GB, used in the video) and Q4_K_M (1.0 GB) |
 | Runtime | llama.cpp b10210 (`llama-server`, Metal), bound to 127.0.0.1, no network calls |
 | Hardware for training and every number | Apple M4 (4P+6E cores), 16 GB unified memory, macOS 27.2.1 |
-| Team | MNM (solo): [iabdullah215](https://github.com/iabdullah215) |
 | Fine-tuned model (GGUF + LoRA adapter) | Hugging Face: [hwatsauce/apkscan-local](https://huggingface.co/hwatsauce/apkscan-local) |
 | Demo video | YouTube: [https://youtu.be/BUchPPf7S3A](https://youtu.be/BUchPPf7S3A) |
 
@@ -51,7 +50,7 @@ Fine-tuning details:
 ## What is in this repository
 
 ```
-MNM/
+apkscan-local/
   README.md                 this file
   SHA256SUMS.txt            checksums of the model files and the demo video (hosted on Hugging Face and YouTube)
   LICENSE                   MIT (our code)
