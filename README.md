@@ -1,6 +1,6 @@
 # apkscan-local
 
-This repository is the evidence for the entry: fine-tuning details, the before/after comparison, the reports produced in the demo video, every raw model answer behind every number, the charts, training configs and logs, the ground-truth labels, and a snapshot of the code. The model files are on Hugging Face and the demo video is on YouTube (links below). Every number here is a real measurement on apps the model never saw in training, including what still fails.
+This repository is the evidence for the fine-tuning details, the before/after comparison, the reports produced in the demo video, every raw model answer behind every number, the charts, training configs and logs, the ground-truth labels, and a snapshot of the code. The model files are on Hugging Face and the demo video is on YouTube (links below). Every number here is a real measurement on apps the model never saw in training, including what still fails.
 
 | | |
 |---|---|
