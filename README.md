@@ -1,8 +1,4 @@
-# apkscan-local, by team MNM
-
-**Qwen Local Hackathon 2026 (Qwen Pakistan) entry: offline Android vulnerability triage with a fine-tuned Qwen2.5-Coder-1.5B.**
-
-Team MNM is a one-person team: [iabdullah215](https://github.com/iabdullah215).
+# apkscan-local
 
 This repository is the evidence for the entry: fine-tuning details, the before/after comparison, the reports produced in the demo video, every raw model answer behind every number, the charts, training configs and logs, the ground-truth labels, and a snapshot of the code. The model files are on Hugging Face and the demo video is on YouTube (links below). Every number here is a real measurement on apps the model never saw in training, including what still fails.
 
